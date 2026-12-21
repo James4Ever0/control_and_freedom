@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自由究竟意味着什么？ · 在控制与自由之间</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="tb-left">
+    <button class="icon-btn" id="menuBtn" aria-label="显示/隐藏侧栏" title="侧栏">☰</button>
+    <a class="icon-btn desktop-only" href="index.html" aria-label="首页" title="首页">⌂</a>
+  </div>
+  <span class="site-title">在控制与自由之间</span>
+  <div class="tb-right">
+    <a class="icon-btn desktop-only" href="https://github.com/james4ever0/control_and_freedom/releases" aria-label="PDF 下载" title="PDF 下载">⬇</a>
+    <a class="icon-btn desktop-only" href="https://github.com/james4ever0/control_and_freedom" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+    <button class="icon-btn desktop-only" id="themeBtn" aria-label="切换主题" title="主题">◐</button>
+    <div class="more-wrap mobile-only">
+      <button class="icon-btn" id="moreBtn" aria-label="更多" title="更多">⋮</button>
+      <div class="more-menu" id="moreMenu" hidden>
+        <a href="index.html">⌂ 首页</a>
+        <a href="https://github.com/james4ever0/control_and_freedom/releases">⬇ PDF 下载</a>
+        <a href="https://github.com/james4ever0/control_and_freedom"><svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg> GitHub</a>
+        <button type="button" id="themeBtnM">◐ 切换主题</button>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="overlay" id="overlay"></div>
+<nav class="sidebar" id="sidebar">
+<div class="nav-book">
+<a class="nav-book-title" href="index.html">在控制与自由之间</a>
+<div class="nav-group"><div class="nav-group-title">短篇</div><ul>
+<li><a href="s01.html">我似乎觉得有什么在看着我</a></li>
+<li><a href="s02.html">我为什么如此需要控制</a></li>
+<li><a href="s03.html">我如何学会通过模仿接近别人</a></li>
+<li><a href="s04.html">喜欢、依赖、占有与爱情</a></li>
+<li><a href="s05.html">当我试图用技术控制世界</a></li>
+<li><a href="s06.html">当控制失效，我开始怀疑自己</a></li>
+<li><a href="s07.html">我开始重新理解自由</a></li>
+<li><a href="s08.html">如果爱不意味着控制</a></li>
+</ul></div>
+<div class="nav-group"><div class="nav-group-title">长篇</div>
+<ul><li><a href="l00.html">序言：寻找自己的生活</a></li></ul>
+<div class="nav-part-group"><div class="nav-part">第一部分：我所处的世界——规则与规训</div><ul class="nav-sub">
+<li><a href="l101.html">为什么我必须和别人比较？</a></li>
+<li><a href="l102.html">标准答案与优等生崇拜</a></li>
+<li><a href="l103.html">模仿、学习与思想的自主权</a></li>
+<li><a href="l104.html">社会精英与被机器化的人生</a></li>
+<li><a href="l105.html">竞争、控制与人与人之间的相互利用</a></li>
+<li><a href="l106.html">主流价值观与责任的困境</a></li>
+<li><a href="l107.html">反抗规则，还是重新建立自己的规则？</a></li>
+<li><a href="l108.html">混乱、未知与标准化社会</a></li>
+<li><a href="l109.html">人工智能与新的社会控制</a></li>
+<li><a href="l110.html">建立属于自己的意识领地</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第二部分：身体与自我——无法摆脱的生物属性</div><ul class="nav-sub">
+<li><a href="l201.html">身体是一座无法轻易离开的牢笼</a></li>
+<li><a href="l202.html">情绪、神经系统与身体的相互影响</a></li>
+<li><a href="l203.html">激素与性别：我为什么如此在意自己的身体？</a></li>
+<li><a href="l204.html">对性腺的厌恶与身体自主权</a></li>
+<li><a href="l205.html">女性化表达、声音与重新认识自己</a></li>
+<li><a href="l206.html">欲望、愉悦与情绪资源化</a></li>
+<li><a href="l207.html">药物、生物黑客与自我实验的边界</a></li>
+<li><a href="l208.html">衰老、永生与对生物属性的反抗</a></li>
+<li><a href="l209.html">身体改造与未来的人机融合</a></li>
+<li><a href="l210.html" class="active">自由究竟意味着什么？</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第三部分：人与人之间——喜欢、讨厌与相互控制</div><ul class="nav-sub">
+<li><a href="l301.html">我究竟是喜欢一个人，还是讨厌一个人？</a></li>
+<li><a href="l302.html">善意背后的动机：为什么我总觉得自己可能被利用？</a></li>
+<li><a href="l303.html">初恋、评价与情绪价值</a></li>
+<li><a href="l304.html">喜欢与讨厌为什么总是纠缠在一起？</a></li>
+<li><a href="l305.html">性别、性格模仿与亲密关系</a></li>
+<li><a href="l306.html">为什么我有时会攻击那些对我好的人？</a></li>
+<li><a href="l307.html">关系中的付出、索取与责任</a></li>
+<li><a href="l308.html">恋爱究竟是一种相互照顾，还是一场消耗？</a></li>
+<li><a href="l309.html">一个人生活，是否反而更加自由？</a></li>
+<li><a href="l310.html">喜欢一个人，是否意味着要把自己交给他？</a></li>
+<li><a href="l311.html">当所有人都在互相控制时，爱还剩下什么？</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第四部分：记忆与创伤——我为什么变成这样</div><ul class="nav-sub">
+<li><a href="l401.html">家庭环境：从父亲身上学到的控制</a></li>
+<li><a href="l402.html">童年与学校：欺负、竞争和无法理解的规则</a></li>
+<li><a href="l403.html">成绩、同学与竞争：为什么我逐渐不相信别人</a></li>
+<li><a href="l404.html">双手写字：不愿意接受既定的生活方式</a></li>
+<li><a href="l405.html">第一台电脑：对失去的恐惧</a></li>
+<li><a href="l406.html">名字、电话与日常生活中的防御机制</a></li>
+<li><a href="l407.html">从具体的伤害到对整个世界的恐惧</a></li>
+<li><a href="l408.html">对他人的猜疑：为什么连善意也无法接受</a></li>
+<li><a href="l409.html">对过去的反复回忆：无法结束的自我审判</a></li>
+<li><a href="l410.html">学习与自我否定：为什么总觉得自己追不上别人</a></li>
+<li><a href="l411.html">假装自己拥有控制权：反抗与失控之间</a></li>
+<li><a href="l412.html">重新理解过去：我究竟是在保护自己，还是在重复伤害</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第五部分：永生与死亡——对存在意义的追问</div><ul class="nav-sub">
+<li><a href="l501.html">人生是一场没有答案的试卷</a></li>
+<li><a href="l502.html">快乐是否真实，痛苦是否必要</a></li>
+<li><a href="l503.html">现实、记忆与无法确定的真实</a></li>
+<li><a href="l504.html">控制一切，还是接受不可控</a></li>
+<li><a href="l505.html">永生：对死亡的恐惧与对时间的渴望</a></li>
+<li><a href="l506.html">永生与孤独：如果所有人都会离开</a></li>
+<li><a href="l507.html">死亡、轮回与无法逃避的终点</a></li>
+<li><a href="l508.html">上帝、命运与自由意志</a></li>
+<li><a href="l509.html">人工智能：让另一个意识替我寻找答案</a></li>
+<li><a href="l510.html">生命的摇摆：人为什么永远无法满足</a></li>
+<li><a href="l511.html">社会、进步与人类的未来</a></li>
+<li><a href="l512.html">哲学家与永远无法解决的问题</a></li>
+<li><a href="l513.html">身份、命运与存在的意义</a></li>
+<li><a href="l514.html">人工智能、上帝与最后的拼图</a></li>
+<li><a href="l515.html">痛苦与美好，最终是否会变得无足轻重</a></li>
+<li><a href="l516.html">如果人生终究会结束，我们应该如何生活</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第六部分：重新获得主动权——建立自己的生活</div><ul class="nav-sub">
+<li><a href="l601.html">按照自己的方式生活</a></li>
+<li><a href="l602.html">不再为了评分和竞争而做事</a></li>
+<li><a href="l603.html">重新发现自己的表达方式</a></li>
+<li><a href="l604.html">把想法转化为实际行动</a></li>
+<li><a href="l605.html">重新认识学习、效率与反馈</a></li>
+<li><a href="l606.html">重新认识工作与职业选择</a></li>
+<li><a href="l607.html">重新建立人与机器之间的关系</a></li>
+<li><a href="l608.html">利用现代工具重新组织自己的创造力</a></li>
+<li><a href="l609.html">重新理解自己的生活秩序</a></li>
+<li><a href="l610.html">重新获得属于自己的幸福</a></li>
+</ul></div>
+<ul><li><a href="lend.html">尾声</a></li></ul>
+</div></div>
+</nav>
+<main class="content">
+  <article class="page">
+    <p class="kicker">长篇 · 第二部分：身体与自我——无法摆脱的生物属性</p>
+    <h1 class="page-title">自由究竟意味着什么？</h1>
+<p>前几天整理抽屉时，我翻出一盒没吃完的药、一支过期的口红，以及一张写了一半又划掉的计划表。</p>
+<p>三样东西挤在同一个格子里，谁也不挨着谁，却好像都属于同一个人。</p>
+<p>一个总想把自己重新组装一遍的人。</p>
+<p>我坐在地上看了它们很久，忽然想问：</p>
+<p>我折腾了这么多年，到底想要什么？</p>
+<p>回头看，我发现自己对身体的很多不满，其实都指向同一个问题：</p>
+<p>为什么我不能决定自己是什么样的人？</p>
+<p>为什么我的身体会产生一些我不喜欢的变化？</p>
+<p>为什么我必须接受某些生理结构、激素水平和社会赋予的性别角色？</p>
+<p>为什么我想改变自己，就必须面对各种现实限制？</p>
+<p>我曾经希望通过切除性腺、调节激素、改变声音、改变外表，甚至通过未来的基因技术，彻底摆脱那些让我感到不舒服的东西。</p>
+<p>我列过清单，研究过药物，设想过各种改变身体的办法，甚至幻想过一种“改完之后一切就对了”的生活。</p>
+<p>但现在，我也开始怀疑，身体自主权并不等于对身体进行无限制的改造。</p>
+<p>如果我为了追求某种理想状态，不断尝试未经验证的药物和方法，甚至愿意承担无法挽回的风险，那么我实际上可能正在用另一种方式伤害自己。</p>
+<p>我希望获得自由，却可能因此失去更多自由。</p>
+<p>我希望掌控身体，却可能因为过度控制，把自己关进一间更小的屋子。</p>
+<p>身体不是一件可以随时更换的衣服，也不是一台可以无限拆卸和重装的机器。</p>
+<p>它承载着我的记忆、感受、经历和生命活动。</p>
+<p>包括那些我讨厌的部分，它们也陪了我很多年，替我承受过一些我当时根本没有意识到的事情。</p>
+<p>我可以不喜欢身体的某些部分，可以希望改变自己的性别表达，可以探索不同的身体状态，也可以对未来的生物技术抱有期待。</p>
+<p>但我不必因为暂时无法改变某个生理特征，就认为自己的人生已经失败。</p>
+<p>我也不必把所有不舒服都归因于某一种激素，不必把所有情绪问题都理解成生理故障。</p>
+<p>有时候，我需要的可能只是休息、理解、一次像样的谈话，或者适当的医疗帮助，而不是继续寻找下一种能够改变自己的药物。</p>
+<p>我也逐渐意识到，自己可能一直在追求一种不存在的完美状态。</p>
+<p>声音也好，外表也好，激素和身体结构也好，总有下一样让我觉得不够好。</p>
+<p>如果每一次改变之后，都能找到下一个需要改变的地方，那么这种追求是不是永远不会结束？</p>
+<p>我有时候觉得，自己就像一个不断更新系统的程序。</p>
+<p>每次更新之前，都觉得新版本一定能够解决所有问题。</p>
+<p>结果更新完成之后，又发现还有新的漏洞。</p>
+<p>于是继续更新。</p>
+<p>如果有一天，我终于把自己改造成了想象中的样子，却发现自己仍然不满意，那么我究竟应该怎么办？</p>
+<p>继续改吗？</p>
+<p>还是承认，有些问题可能并不来自身体本身？</p>
+<p>我想要的自由，应该包含选择改变的权利，也包含暂时不改变的权利。</p>
+<p>包含探索未知的权利，也包含承认自己不知道的权利。</p>
+<p>包含追求理想身体的权利，也包含不必因为身体不符合某种标准而否定自己的权利。</p>
+<p>只是这些权利说起来都很体面，落到具体的某一天却很难。</p>
+<p>比如，一个什么都不必改、也什么都不必证明的下午，我往往反而坐不住。</p>
+<p>手会伸向手机，眼睛会去寻找下一个可以优化的地方。</p>
+<p>我甚至会开始思考，今天是不是应该研究一下某种新的药物，或者看看有没有什么新的技术能够改善身体状态。</p>
+<p>好像只要停止探索，我就会失去某种重要的东西。</p>
+<p>但也许，我真正害怕的并不是停止探索。</p>
+<p>而是停止探索之后，必须面对一个事实：即使我已经尽可能改变自己，也未必能够得到一个完全符合期待的身体。</p>
+<p>这可能才是最难接受的事情。</p>
+<p>我一直希望能够通过知识和技术摆脱身体的限制，却逐渐发现，知识本身也有边界，技术本身也有风险，而所谓的自我，可能也并不是一个能够完全独立于身体存在的东西。</p>
+<p>我不能随意决定自己什么时候疲惫，不能完全控制自己的情绪，也不能保证未来的身体一定按照自己的期待发展。</p>
+<p>但我仍然可以选择如何对待这些限制。</p>
+<p>我可以继续探索生物技术，研究衰老，关注医学进步，也可以尝试自己喜欢的声音、服装和表达方式。</p>
+<p>我可以希望未来的身体拥有更多可能性，同时也承认现在的自己并不需要因为某些不足而被彻底否定。</p>
+<p>如果连自己的身体都无法完全掌控，那么自由或许并不是彻底消除身体的限制，而是在认识这些限制之后，仍然能够决定自己如何生活。</p>
+<p>只是我到现在也没有完全弄明白：</p>
+<p>那个所谓的“决定如何生活”的我，到底是站在身体之外做选择的人，还是这具身体、这些激素、这段记忆和所有经历，临时拼凑出来、又误以为自己独立存在的影子？</p>
+<p>如果有一天，我真的能够改变身体的一切，那么我究竟是获得了自由，还是只是把自己变成了另一个更加陌生的人？</p>
+<p>我不知道。</p>
+<p>也许自由并不是终于能够把自己改造成某种完美的东西。</p>
+<p>也许自由只是有一天，我终于不再需要通过不断改造自己，来证明自己有资格好好生活。</p>
+  </article>
+  <nav class="prevnext">
+    <a href="l209.html">← 上一章</a><a href="l301.html">下一章 →</a>
+  </nav>
+</main>
+<script src="nav.js"></script>
+</body>
+</html>

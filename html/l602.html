@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>不再为了评分和竞争而做事 · 在控制与自由之间</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="tb-left">
+    <button class="icon-btn" id="menuBtn" aria-label="显示/隐藏侧栏" title="侧栏">☰</button>
+    <a class="icon-btn desktop-only" href="index.html" aria-label="首页" title="首页">⌂</a>
+  </div>
+  <span class="site-title">在控制与自由之间</span>
+  <div class="tb-right">
+    <a class="icon-btn desktop-only" href="https://github.com/james4ever0/control_and_freedom/releases" aria-label="PDF 下载" title="PDF 下载">⬇</a>
+    <a class="icon-btn desktop-only" href="https://github.com/james4ever0/control_and_freedom" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+    <button class="icon-btn desktop-only" id="themeBtn" aria-label="切换主题" title="主题">◐</button>
+    <div class="more-wrap mobile-only">
+      <button class="icon-btn" id="moreBtn" aria-label="更多" title="更多">⋮</button>
+      <div class="more-menu" id="moreMenu" hidden>
+        <a href="index.html">⌂ 首页</a>
+        <a href="https://github.com/james4ever0/control_and_freedom/releases">⬇ PDF 下载</a>
+        <a href="https://github.com/james4ever0/control_and_freedom"><svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg> GitHub</a>
+        <button type="button" id="themeBtnM">◐ 切换主题</button>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="overlay" id="overlay"></div>
+<nav class="sidebar" id="sidebar">
+<div class="nav-book">
+<a class="nav-book-title" href="index.html">在控制与自由之间</a>
+<div class="nav-group"><div class="nav-group-title">短篇</div><ul>
+<li><a href="s01.html">我似乎觉得有什么在看着我</a></li>
+<li><a href="s02.html">我为什么如此需要控制</a></li>
+<li><a href="s03.html">我如何学会通过模仿接近别人</a></li>
+<li><a href="s04.html">喜欢、依赖、占有与爱情</a></li>
+<li><a href="s05.html">当我试图用技术控制世界</a></li>
+<li><a href="s06.html">当控制失效，我开始怀疑自己</a></li>
+<li><a href="s07.html">我开始重新理解自由</a></li>
+<li><a href="s08.html">如果爱不意味着控制</a></li>
+</ul></div>
+<div class="nav-group"><div class="nav-group-title">长篇</div>
+<ul><li><a href="l00.html">序言：寻找自己的生活</a></li></ul>
+<div class="nav-part-group"><div class="nav-part">第一部分：我所处的世界——规则与规训</div><ul class="nav-sub">
+<li><a href="l101.html">为什么我必须和别人比较？</a></li>
+<li><a href="l102.html">标准答案与优等生崇拜</a></li>
+<li><a href="l103.html">模仿、学习与思想的自主权</a></li>
+<li><a href="l104.html">社会精英与被机器化的人生</a></li>
+<li><a href="l105.html">竞争、控制与人与人之间的相互利用</a></li>
+<li><a href="l106.html">主流价值观与责任的困境</a></li>
+<li><a href="l107.html">反抗规则，还是重新建立自己的规则？</a></li>
+<li><a href="l108.html">混乱、未知与标准化社会</a></li>
+<li><a href="l109.html">人工智能与新的社会控制</a></li>
+<li><a href="l110.html">建立属于自己的意识领地</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第二部分：身体与自我——无法摆脱的生物属性</div><ul class="nav-sub">
+<li><a href="l201.html">身体是一座无法轻易离开的牢笼</a></li>
+<li><a href="l202.html">情绪、神经系统与身体的相互影响</a></li>
+<li><a href="l203.html">激素与性别：我为什么如此在意自己的身体？</a></li>
+<li><a href="l204.html">对性腺的厌恶与身体自主权</a></li>
+<li><a href="l205.html">女性化表达、声音与重新认识自己</a></li>
+<li><a href="l206.html">欲望、愉悦与情绪资源化</a></li>
+<li><a href="l207.html">药物、生物黑客与自我实验的边界</a></li>
+<li><a href="l208.html">衰老、永生与对生物属性的反抗</a></li>
+<li><a href="l209.html">身体改造与未来的人机融合</a></li>
+<li><a href="l210.html">自由究竟意味着什么？</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第三部分：人与人之间——喜欢、讨厌与相互控制</div><ul class="nav-sub">
+<li><a href="l301.html">我究竟是喜欢一个人，还是讨厌一个人？</a></li>
+<li><a href="l302.html">善意背后的动机：为什么我总觉得自己可能被利用？</a></li>
+<li><a href="l303.html">初恋、评价与情绪价值</a></li>
+<li><a href="l304.html">喜欢与讨厌为什么总是纠缠在一起？</a></li>
+<li><a href="l305.html">性别、性格模仿与亲密关系</a></li>
+<li><a href="l306.html">为什么我有时会攻击那些对我好的人？</a></li>
+<li><a href="l307.html">关系中的付出、索取与责任</a></li>
+<li><a href="l308.html">恋爱究竟是一种相互照顾，还是一场消耗？</a></li>
+<li><a href="l309.html">一个人生活，是否反而更加自由？</a></li>
+<li><a href="l310.html">喜欢一个人，是否意味着要把自己交给他？</a></li>
+<li><a href="l311.html">当所有人都在互相控制时，爱还剩下什么？</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第四部分：记忆与创伤——我为什么变成这样</div><ul class="nav-sub">
+<li><a href="l401.html">家庭环境：从父亲身上学到的控制</a></li>
+<li><a href="l402.html">童年与学校：欺负、竞争和无法理解的规则</a></li>
+<li><a href="l403.html">成绩、同学与竞争：为什么我逐渐不相信别人</a></li>
+<li><a href="l404.html">双手写字：不愿意接受既定的生活方式</a></li>
+<li><a href="l405.html">第一台电脑：对失去的恐惧</a></li>
+<li><a href="l406.html">名字、电话与日常生活中的防御机制</a></li>
+<li><a href="l407.html">从具体的伤害到对整个世界的恐惧</a></li>
+<li><a href="l408.html">对他人的猜疑：为什么连善意也无法接受</a></li>
+<li><a href="l409.html">对过去的反复回忆：无法结束的自我审判</a></li>
+<li><a href="l410.html">学习与自我否定：为什么总觉得自己追不上别人</a></li>
+<li><a href="l411.html">假装自己拥有控制权：反抗与失控之间</a></li>
+<li><a href="l412.html">重新理解过去：我究竟是在保护自己，还是在重复伤害</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第五部分：永生与死亡——对存在意义的追问</div><ul class="nav-sub">
+<li><a href="l501.html">人生是一场没有答案的试卷</a></li>
+<li><a href="l502.html">快乐是否真实，痛苦是否必要</a></li>
+<li><a href="l503.html">现实、记忆与无法确定的真实</a></li>
+<li><a href="l504.html">控制一切，还是接受不可控</a></li>
+<li><a href="l505.html">永生：对死亡的恐惧与对时间的渴望</a></li>
+<li><a href="l506.html">永生与孤独：如果所有人都会离开</a></li>
+<li><a href="l507.html">死亡、轮回与无法逃避的终点</a></li>
+<li><a href="l508.html">上帝、命运与自由意志</a></li>
+<li><a href="l509.html">人工智能：让另一个意识替我寻找答案</a></li>
+<li><a href="l510.html">生命的摇摆：人为什么永远无法满足</a></li>
+<li><a href="l511.html">社会、进步与人类的未来</a></li>
+<li><a href="l512.html">哲学家与永远无法解决的问题</a></li>
+<li><a href="l513.html">身份、命运与存在的意义</a></li>
+<li><a href="l514.html">人工智能、上帝与最后的拼图</a></li>
+<li><a href="l515.html">痛苦与美好，最终是否会变得无足轻重</a></li>
+<li><a href="l516.html">如果人生终究会结束，我们应该如何生活</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第六部分：重新获得主动权——建立自己的生活</div><ul class="nav-sub">
+<li><a href="l601.html">按照自己的方式生活</a></li>
+<li><a href="l602.html" class="active">不再为了评分和竞争而做事</a></li>
+<li><a href="l603.html">重新发现自己的表达方式</a></li>
+<li><a href="l604.html">把想法转化为实际行动</a></li>
+<li><a href="l605.html">重新认识学习、效率与反馈</a></li>
+<li><a href="l606.html">重新认识工作与职业选择</a></li>
+<li><a href="l607.html">重新建立人与机器之间的关系</a></li>
+<li><a href="l608.html">利用现代工具重新组织自己的创造力</a></li>
+<li><a href="l609.html">重新理解自己的生活秩序</a></li>
+<li><a href="l610.html">重新获得属于自己的幸福</a></li>
+</ul></div>
+<ul><li><a href="lend.html">尾声</a></li></ul>
+</div></div>
+</nav>
+<main class="content">
+  <article class="page">
+    <p class="kicker">长篇 · 第六部分：重新获得主动权——建立自己的生活</p>
+    <h1 class="page-title">不再为了评分和竞争而做事</h1>
+<p>这种对自主权的追求，也让我开始重新审视过去的学习经历。</p>
+<p>以前我掌握过速记法、速读法、录音法、记笔记法等各种学习方法，当时用得还不错，记东西也比较快。可是到了现在，每次重新翻到这些旧资料，都会勾起一遍又一遍的回忆。</p>
+<p>我有时候会反复翻阅以前看过的东西，好像只是为了给自己过去的行为找一个解释。</p>
+<p>我当年那么拼命地记，到底是为了真正记住知识，还是为了在某个再也等不来的考场上，证明自己没有白活？</p>
+<p>过去，我似乎总是需要某种外部目标来证明自己正在进步。考试、比赛、排名、证书，以及别人对我的评价，都可能成为我继续行动的理由。</p>
+<p>可一旦这些外部目标消失，我反而不知道自己还要不要继续做下去。</p>
+<p>没有考试，没有明确的对手，也没有人要求我必须在某个时间交出什么，我突然不知道自己应该做什么。</p>
+<p>这挺吓人的：原来我这么多年的努力，可能一直都是租来的。房东一收房，我就站在空地上，手里攥着一把不知道能开哪扇门的钥匙。</p>
+<p>不过，要是真的有必要做一件事情，也没有必要总是计较累不累，更没有必要把规则、输赢和外界评价当成唯一的标准。</p>
+<p>就像写文章一样，如果我不再那么在意评分，而是更加关注自己真正想表达什么，写作本身就会变成另一回事。</p>
+<p>研究网络安全也是如此。如果我不是为了拿到比赛的大奖，不是为了证明自己比别人厉害，而是为了加固自己的基础设施，真正理解系统的运行方式，那么学习这件事情就会重新获得它本来的意义。</p>
+<p>别人的噱头只是我进入某个领域的契机，进来之后要做什么，我说了算。</p>
+<p>我不会因为别人告诉我某个地方值得参观，就必须跟着导游到处乱逛；也不会因为别人说某条路线比较正确，就放弃自己原本想去的地方。</p>
+<p>我可以借助别人的经验进入一个领域，但没有必要把自己的一生都交给别人的行程表。</p>
+<p>我逐渐意识到，学习不应该永远依赖考试和竞争来驱动。一种方法如果确实有用，它就可以留在自己的生活里；如果已经没有必要，也没有必要因为过去曾经使用过它，就强迫自己继续坚持。</p>
+<p>我不需要为了证明过去的自己没有做错，而不断重复过去的行为。</p>
+<p>但是，当我真正合上那本速记手册的时候，心里还是会空一下。</p>
+<p>如果不再有人给我打分，那么我每天做的这些事，究竟是在往前走，还是只是在一个没有观众的房间里，自己给自己鼓掌？</p>
+<p>我也不知道。</p>
+<p>也许我真正需要改变的，并不是放弃所有外部目标，而是重新建立自己与目标之间的关系。</p>
+<p>考试可以是学习的契机，比赛可以是检验能力的方式，证书也可以成为职业发展的工具。但是，它们不应该成为我判断自己是否有价值的唯一依据。</p>
+<p>我可以为了一个目标努力，也可以在目标消失之后，继续做自己认为有意义的事情。</p>
+<p>至少，我不想再把自己的人生完全建立在别人提供的评分体系上。</p>
+  </article>
+  <nav class="prevnext">
+    <a href="l601.html">← 上一章</a><a href="l603.html">下一章 →</a>
+  </nav>
+</main>
+<script src="nav.js"></script>
+</body>
+</html>

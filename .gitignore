@@ -1,0 +1,16 @@
+# 构建产物
+build/
+output/
+output_html/
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 系统 / 编辑器
+.DS_Store
+*.swp

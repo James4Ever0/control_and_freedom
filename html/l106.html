@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>主流价值观与责任的困境 · 在控制与自由之间</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="tb-left">
+    <button class="icon-btn" id="menuBtn" aria-label="显示/隐藏侧栏" title="侧栏">☰</button>
+    <a class="icon-btn desktop-only" href="index.html" aria-label="首页" title="首页">⌂</a>
+  </div>
+  <span class="site-title">在控制与自由之间</span>
+  <div class="tb-right">
+    <a class="icon-btn desktop-only" href="https://github.com/james4ever0/control_and_freedom/releases" aria-label="PDF 下载" title="PDF 下载">⬇</a>
+    <a class="icon-btn desktop-only" href="https://github.com/james4ever0/control_and_freedom" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+    <button class="icon-btn desktop-only" id="themeBtn" aria-label="切换主题" title="主题">◐</button>
+    <div class="more-wrap mobile-only">
+      <button class="icon-btn" id="moreBtn" aria-label="更多" title="更多">⋮</button>
+      <div class="more-menu" id="moreMenu" hidden>
+        <a href="index.html">⌂ 首页</a>
+        <a href="https://github.com/james4ever0/control_and_freedom/releases">⬇ PDF 下载</a>
+        <a href="https://github.com/james4ever0/control_and_freedom"><svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg> GitHub</a>
+        <button type="button" id="themeBtnM">◐ 切换主题</button>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="overlay" id="overlay"></div>
+<nav class="sidebar" id="sidebar">
+<div class="nav-book">
+<a class="nav-book-title" href="index.html">在控制与自由之间</a>
+<div class="nav-group"><div class="nav-group-title">短篇</div><ul>
+<li><a href="s01.html">我似乎觉得有什么在看着我</a></li>
+<li><a href="s02.html">我为什么如此需要控制</a></li>
+<li><a href="s03.html">我如何学会通过模仿接近别人</a></li>
+<li><a href="s04.html">喜欢、依赖、占有与爱情</a></li>
+<li><a href="s05.html">当我试图用技术控制世界</a></li>
+<li><a href="s06.html">当控制失效，我开始怀疑自己</a></li>
+<li><a href="s07.html">我开始重新理解自由</a></li>
+<li><a href="s08.html">如果爱不意味着控制</a></li>
+</ul></div>
+<div class="nav-group"><div class="nav-group-title">长篇</div>
+<ul><li><a href="l00.html">序言：寻找自己的生活</a></li></ul>
+<div class="nav-part-group"><div class="nav-part">第一部分：我所处的世界——规则与规训</div><ul class="nav-sub">
+<li><a href="l101.html">为什么我必须和别人比较？</a></li>
+<li><a href="l102.html">标准答案与优等生崇拜</a></li>
+<li><a href="l103.html">模仿、学习与思想的自主权</a></li>
+<li><a href="l104.html">社会精英与被机器化的人生</a></li>
+<li><a href="l105.html">竞争、控制与人与人之间的相互利用</a></li>
+<li><a href="l106.html" class="active">主流价值观与责任的困境</a></li>
+<li><a href="l107.html">反抗规则，还是重新建立自己的规则？</a></li>
+<li><a href="l108.html">混乱、未知与标准化社会</a></li>
+<li><a href="l109.html">人工智能与新的社会控制</a></li>
+<li><a href="l110.html">建立属于自己的意识领地</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第二部分：身体与自我——无法摆脱的生物属性</div><ul class="nav-sub">
+<li><a href="l201.html">身体是一座无法轻易离开的牢笼</a></li>
+<li><a href="l202.html">情绪、神经系统与身体的相互影响</a></li>
+<li><a href="l203.html">激素与性别：我为什么如此在意自己的身体？</a></li>
+<li><a href="l204.html">对性腺的厌恶与身体自主权</a></li>
+<li><a href="l205.html">女性化表达、声音与重新认识自己</a></li>
+<li><a href="l206.html">欲望、愉悦与情绪资源化</a></li>
+<li><a href="l207.html">药物、生物黑客与自我实验的边界</a></li>
+<li><a href="l208.html">衰老、永生与对生物属性的反抗</a></li>
+<li><a href="l209.html">身体改造与未来的人机融合</a></li>
+<li><a href="l210.html">自由究竟意味着什么？</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第三部分：人与人之间——喜欢、讨厌与相互控制</div><ul class="nav-sub">
+<li><a href="l301.html">我究竟是喜欢一个人，还是讨厌一个人？</a></li>
+<li><a href="l302.html">善意背后的动机：为什么我总觉得自己可能被利用？</a></li>
+<li><a href="l303.html">初恋、评价与情绪价值</a></li>
+<li><a href="l304.html">喜欢与讨厌为什么总是纠缠在一起？</a></li>
+<li><a href="l305.html">性别、性格模仿与亲密关系</a></li>
+<li><a href="l306.html">为什么我有时会攻击那些对我好的人？</a></li>
+<li><a href="l307.html">关系中的付出、索取与责任</a></li>
+<li><a href="l308.html">恋爱究竟是一种相互照顾，还是一场消耗？</a></li>
+<li><a href="l309.html">一个人生活，是否反而更加自由？</a></li>
+<li><a href="l310.html">喜欢一个人，是否意味着要把自己交给他？</a></li>
+<li><a href="l311.html">当所有人都在互相控制时，爱还剩下什么？</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第四部分：记忆与创伤——我为什么变成这样</div><ul class="nav-sub">
+<li><a href="l401.html">家庭环境：从父亲身上学到的控制</a></li>
+<li><a href="l402.html">童年与学校：欺负、竞争和无法理解的规则</a></li>
+<li><a href="l403.html">成绩、同学与竞争：为什么我逐渐不相信别人</a></li>
+<li><a href="l404.html">双手写字：不愿意接受既定的生活方式</a></li>
+<li><a href="l405.html">第一台电脑：对失去的恐惧</a></li>
+<li><a href="l406.html">名字、电话与日常生活中的防御机制</a></li>
+<li><a href="l407.html">从具体的伤害到对整个世界的恐惧</a></li>
+<li><a href="l408.html">对他人的猜疑：为什么连善意也无法接受</a></li>
+<li><a href="l409.html">对过去的反复回忆：无法结束的自我审判</a></li>
+<li><a href="l410.html">学习与自我否定：为什么总觉得自己追不上别人</a></li>
+<li><a href="l411.html">假装自己拥有控制权：反抗与失控之间</a></li>
+<li><a href="l412.html">重新理解过去：我究竟是在保护自己，还是在重复伤害</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第五部分：永生与死亡——对存在意义的追问</div><ul class="nav-sub">
+<li><a href="l501.html">人生是一场没有答案的试卷</a></li>
+<li><a href="l502.html">快乐是否真实，痛苦是否必要</a></li>
+<li><a href="l503.html">现实、记忆与无法确定的真实</a></li>
+<li><a href="l504.html">控制一切，还是接受不可控</a></li>
+<li><a href="l505.html">永生：对死亡的恐惧与对时间的渴望</a></li>
+<li><a href="l506.html">永生与孤独：如果所有人都会离开</a></li>
+<li><a href="l507.html">死亡、轮回与无法逃避的终点</a></li>
+<li><a href="l508.html">上帝、命运与自由意志</a></li>
+<li><a href="l509.html">人工智能：让另一个意识替我寻找答案</a></li>
+<li><a href="l510.html">生命的摇摆：人为什么永远无法满足</a></li>
+<li><a href="l511.html">社会、进步与人类的未来</a></li>
+<li><a href="l512.html">哲学家与永远无法解决的问题</a></li>
+<li><a href="l513.html">身份、命运与存在的意义</a></li>
+<li><a href="l514.html">人工智能、上帝与最后的拼图</a></li>
+<li><a href="l515.html">痛苦与美好，最终是否会变得无足轻重</a></li>
+<li><a href="l516.html">如果人生终究会结束，我们应该如何生活</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第六部分：重新获得主动权——建立自己的生活</div><ul class="nav-sub">
+<li><a href="l601.html">按照自己的方式生活</a></li>
+<li><a href="l602.html">不再为了评分和竞争而做事</a></li>
+<li><a href="l603.html">重新发现自己的表达方式</a></li>
+<li><a href="l604.html">把想法转化为实际行动</a></li>
+<li><a href="l605.html">重新认识学习、效率与反馈</a></li>
+<li><a href="l606.html">重新认识工作与职业选择</a></li>
+<li><a href="l607.html">重新建立人与机器之间的关系</a></li>
+<li><a href="l608.html">利用现代工具重新组织自己的创造力</a></li>
+<li><a href="l609.html">重新理解自己的生活秩序</a></li>
+<li><a href="l610.html">重新获得属于自己的幸福</a></li>
+</ul></div>
+<ul><li><a href="lend.html">尾声</a></li></ul>
+</div></div>
+</nav>
+<main class="content">
+  <article class="page">
+    <p class="kicker">长篇 · 第一部分：我所处的世界——规则与规训</p>
+    <h1 class="page-title">主流价值观与责任的困境</h1>
+<p>人与人之间的关系离不开合作，而合作又必然涉及责任。</p>
+<p>我有时候觉得，现代社会最厉害的地方，就是它能够把很多复杂的问题，压缩成一句听起来特别简单的话：</p>
+<p>我应该对自己负责。</p>
+<p>这句话本身当然没错。</p>
+<p>一个人需要对自己的行为负责，需要尽可能照顾自己的生活，也需要考虑自己的选择会给别人带来什么影响。人与人之间能够建立关系，很大程度上也是因为彼此愿意承担一定的责任。</p>
+<p>但问题在于，责任这个词实在太滑了。</p>
+<p>它可以是一个人对另一个人的承诺，也可以是一个人要求另一个人服从自己的借口；可以是维持家庭关系的基础，也可以变成压迫家庭成员的工具。</p>
+<p>最让我不舒服的是，有时候人们会把责任和生产价值混为一谈。</p>
+<p>仿佛一个人只要不能工作、不能创造价值，就是有问题的；只要不能持续产出，就应该被修理。</p>
+<p>如果一个人身体有残疾，有些人可能会先问他为什么不安装假肢；如果一个人患有精神疾病，有些人可能会先问他为什么不按时吃药。</p>
+<p>这些问题并不是完全没有实际意义。辅助器具、药物和医疗服务确实可能改善一个人的生活。但当我们把它们当成衡量一个人是否合格的标准时，事情就开始变得奇怪了。</p>
+<p>好像只要一个人没有恢复到能够正常工作、正常产出、正常参与社会竞争的状态，他就仍然是不合格的。</p>
+<p>这套逻辑如果继续推演下去，甚至会产生一种非常荒谬的结论：</p>
+<p>只要不能工作、不能创造价值，就是有病；蛆只要还能吃东西，就不算有病。</p>
+<p>我当然知道这不是严肃的医学判断。</p>
+<p>我只是想借这个极端例子说明，当健康被彻底等同于生产能力时，连最基本的生命活动都可能被拿来当作评价一个人的标准。</p>
+<p>一个人活着，难道只是为了证明自己还有用吗？</p>
+<p>我有时候甚至怀疑，所谓的正常生活，是不是已经被社会偷偷定义成了一种持续产出的状态。</p>
+<p>我需要工作，需要赚钱，需要消费，需要维持关系，需要承担家庭责任，还需要不断证明自己仍然具有参与社会竞争的能力。</p>
+<p>如果我不工作，我就需要解释为什么不工作；如果我不结婚，我就需要解释为什么不结婚；如果我不生育，我就需要解释为什么不生育。</p>
+<p>仿佛只要我没有按照某种既定的人生路线前进，就必须提交一份详细的情况说明。</p>
+<p>但我觉得，一个人的价值不应该完全取决于他能否产出。</p>
+<p>一个人可以喜欢没有实际用途的东西，可以对某些无法变现的知识产生兴趣，可以花时间观察一只猫在窗台上睡觉，也可以研究一件看起来毫无意义的小事。</p>
+<p>这些事情可能不会让他升职，不会增加收入，也不会让他在任何排行榜上获得名次。</p>
+<p>但它们可能恰恰是一个人仍然像个人的原因。</p>
+<p>我不希望自己的兴趣也被迫参加工作。</p>
+<p>我希望有些事情就是因为我喜欢，所以我才做；不是因为它能够给我带来什么好处，也不是因为它能够证明我比别人更优秀。</p>
+<p>当然，责任本身并不是坏东西。</p>
+<p>如果一个人完全不考虑自己的行为会给别人造成什么影响，那么人与人之间的关系也很难维持。</p>
+<p>父母对子女有责任，伴侣之间有责任，朋友之间也可能有责任。</p>
+<p>但这些责任应该建立在相互理解、合理协商和基本尊重的基础上，而不是单方面要求某个人无限付出。</p>
+<p>尤其是涉及家庭、婚姻和生育的时候，责任似乎更容易变成一团说不清楚的东西。</p>
+<p>有人认为女性应该承担更多家庭照顾责任，有人认为男性应该承担更多经济责任；有人认为结婚生育是人生必须完成的任务，也有人认为不结婚、不生育才是摆脱束缚的方式。</p>
+<p>但如果把所有问题都简单归咎于某一个性别，似乎又会忽略现实中的复杂关系。</p>
+<p>男性可能受到经济责任和社会地位期待的压迫，女性也可能受到家庭劳动、生育和角色期待的压迫。不同的人处在不同的位置，承担的成本也不一样。</p>
+<p>真正值得讨论的，或许不是谁天生应该承担更多，而是为什么某些责任总是被默认分配给某些人，以及当一个人不愿意接受这种分配时，他是否拥有拒绝的空间。</p>
+<p>我不反对人承担责任。</p>
+<p>我反对的是，别人先替我决定了什么是责任，然后再用责任这个词要求我服从。</p>
+<p>如果一段关系只剩下任务清单，那么两个人究竟是在生活，还是在共同经营一个没有工资的项目？</p>
+<p>每天谁做饭，谁洗碗，谁赚钱，谁照顾孩子，谁牺牲时间，谁负责情绪价值。</p>
+<p>这些事情当然都需要有人做。</p>
+<p>但如果所有关系都只剩下这些，那么人与人之间还剩下什么？</p>
+<p>我想起那个荒谬的比喻。</p>
+<p>如果蛆只要还能吃东西，就可以被认为没有问题；如果一个人只要还能工作，就可以被认为健康、正常、有价值，那么蛆和那个还在产出的我，究竟谁更自由？</p>
+<p>我不太愿意回答。</p>
+<p>因为我隐约觉得，自己也已经被这套逻辑影响了很久。</p>
+<p>我甚至会在休息的时候产生负罪感，觉得自己是不是应该做点什么，学习点什么，完成点什么。</p>
+<p>仿佛什么都不做，就是在浪费生命。</p>
+<p>可我又忍不住想问：</p>
+<p>生命究竟是谁的？</p>
+<p>如果我连浪费自己时间的权利都没有，那么所谓的责任，到底是在保护我，还是在接管我？</p>
+  </article>
+  <nav class="prevnext">
+    <a href="l105.html">← 上一章</a><a href="l107.html">下一章 →</a>
+  </nav>
+</main>
+<script src="nav.js"></script>
+</body>
+</html>

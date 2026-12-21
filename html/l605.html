@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>重新认识学习、效率与反馈 · 在控制与自由之间</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="tb-left">
+    <button class="icon-btn" id="menuBtn" aria-label="显示/隐藏侧栏" title="侧栏">☰</button>
+    <a class="icon-btn desktop-only" href="index.html" aria-label="首页" title="首页">⌂</a>
+  </div>
+  <span class="site-title">在控制与自由之间</span>
+  <div class="tb-right">
+    <a class="icon-btn desktop-only" href="https://github.com/james4ever0/control_and_freedom/releases" aria-label="PDF 下载" title="PDF 下载">⬇</a>
+    <a class="icon-btn desktop-only" href="https://github.com/james4ever0/control_and_freedom" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+    <button class="icon-btn desktop-only" id="themeBtn" aria-label="切换主题" title="主题">◐</button>
+    <div class="more-wrap mobile-only">
+      <button class="icon-btn" id="moreBtn" aria-label="更多" title="更多">⋮</button>
+      <div class="more-menu" id="moreMenu" hidden>
+        <a href="index.html">⌂ 首页</a>
+        <a href="https://github.com/james4ever0/control_and_freedom/releases">⬇ PDF 下载</a>
+        <a href="https://github.com/james4ever0/control_and_freedom"><svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg> GitHub</a>
+        <button type="button" id="themeBtnM">◐ 切换主题</button>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="overlay" id="overlay"></div>
+<nav class="sidebar" id="sidebar">
+<div class="nav-book">
+<a class="nav-book-title" href="index.html">在控制与自由之间</a>
+<div class="nav-group"><div class="nav-group-title">短篇</div><ul>
+<li><a href="s01.html">我似乎觉得有什么在看着我</a></li>
+<li><a href="s02.html">我为什么如此需要控制</a></li>
+<li><a href="s03.html">我如何学会通过模仿接近别人</a></li>
+<li><a href="s04.html">喜欢、依赖、占有与爱情</a></li>
+<li><a href="s05.html">当我试图用技术控制世界</a></li>
+<li><a href="s06.html">当控制失效，我开始怀疑自己</a></li>
+<li><a href="s07.html">我开始重新理解自由</a></li>
+<li><a href="s08.html">如果爱不意味着控制</a></li>
+</ul></div>
+<div class="nav-group"><div class="nav-group-title">长篇</div>
+<ul><li><a href="l00.html">序言：寻找自己的生活</a></li></ul>
+<div class="nav-part-group"><div class="nav-part">第一部分：我所处的世界——规则与规训</div><ul class="nav-sub">
+<li><a href="l101.html">为什么我必须和别人比较？</a></li>
+<li><a href="l102.html">标准答案与优等生崇拜</a></li>
+<li><a href="l103.html">模仿、学习与思想的自主权</a></li>
+<li><a href="l104.html">社会精英与被机器化的人生</a></li>
+<li><a href="l105.html">竞争、控制与人与人之间的相互利用</a></li>
+<li><a href="l106.html">主流价值观与责任的困境</a></li>
+<li><a href="l107.html">反抗规则，还是重新建立自己的规则？</a></li>
+<li><a href="l108.html">混乱、未知与标准化社会</a></li>
+<li><a href="l109.html">人工智能与新的社会控制</a></li>
+<li><a href="l110.html">建立属于自己的意识领地</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第二部分：身体与自我——无法摆脱的生物属性</div><ul class="nav-sub">
+<li><a href="l201.html">身体是一座无法轻易离开的牢笼</a></li>
+<li><a href="l202.html">情绪、神经系统与身体的相互影响</a></li>
+<li><a href="l203.html">激素与性别：我为什么如此在意自己的身体？</a></li>
+<li><a href="l204.html">对性腺的厌恶与身体自主权</a></li>
+<li><a href="l205.html">女性化表达、声音与重新认识自己</a></li>
+<li><a href="l206.html">欲望、愉悦与情绪资源化</a></li>
+<li><a href="l207.html">药物、生物黑客与自我实验的边界</a></li>
+<li><a href="l208.html">衰老、永生与对生物属性的反抗</a></li>
+<li><a href="l209.html">身体改造与未来的人机融合</a></li>
+<li><a href="l210.html">自由究竟意味着什么？</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第三部分：人与人之间——喜欢、讨厌与相互控制</div><ul class="nav-sub">
+<li><a href="l301.html">我究竟是喜欢一个人，还是讨厌一个人？</a></li>
+<li><a href="l302.html">善意背后的动机：为什么我总觉得自己可能被利用？</a></li>
+<li><a href="l303.html">初恋、评价与情绪价值</a></li>
+<li><a href="l304.html">喜欢与讨厌为什么总是纠缠在一起？</a></li>
+<li><a href="l305.html">性别、性格模仿与亲密关系</a></li>
+<li><a href="l306.html">为什么我有时会攻击那些对我好的人？</a></li>
+<li><a href="l307.html">关系中的付出、索取与责任</a></li>
+<li><a href="l308.html">恋爱究竟是一种相互照顾，还是一场消耗？</a></li>
+<li><a href="l309.html">一个人生活，是否反而更加自由？</a></li>
+<li><a href="l310.html">喜欢一个人，是否意味着要把自己交给他？</a></li>
+<li><a href="l311.html">当所有人都在互相控制时，爱还剩下什么？</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第四部分：记忆与创伤——我为什么变成这样</div><ul class="nav-sub">
+<li><a href="l401.html">家庭环境：从父亲身上学到的控制</a></li>
+<li><a href="l402.html">童年与学校：欺负、竞争和无法理解的规则</a></li>
+<li><a href="l403.html">成绩、同学与竞争：为什么我逐渐不相信别人</a></li>
+<li><a href="l404.html">双手写字：不愿意接受既定的生活方式</a></li>
+<li><a href="l405.html">第一台电脑：对失去的恐惧</a></li>
+<li><a href="l406.html">名字、电话与日常生活中的防御机制</a></li>
+<li><a href="l407.html">从具体的伤害到对整个世界的恐惧</a></li>
+<li><a href="l408.html">对他人的猜疑：为什么连善意也无法接受</a></li>
+<li><a href="l409.html">对过去的反复回忆：无法结束的自我审判</a></li>
+<li><a href="l410.html">学习与自我否定：为什么总觉得自己追不上别人</a></li>
+<li><a href="l411.html">假装自己拥有控制权：反抗与失控之间</a></li>
+<li><a href="l412.html">重新理解过去：我究竟是在保护自己，还是在重复伤害</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第五部分：永生与死亡——对存在意义的追问</div><ul class="nav-sub">
+<li><a href="l501.html">人生是一场没有答案的试卷</a></li>
+<li><a href="l502.html">快乐是否真实，痛苦是否必要</a></li>
+<li><a href="l503.html">现实、记忆与无法确定的真实</a></li>
+<li><a href="l504.html">控制一切，还是接受不可控</a></li>
+<li><a href="l505.html">永生：对死亡的恐惧与对时间的渴望</a></li>
+<li><a href="l506.html">永生与孤独：如果所有人都会离开</a></li>
+<li><a href="l507.html">死亡、轮回与无法逃避的终点</a></li>
+<li><a href="l508.html">上帝、命运与自由意志</a></li>
+<li><a href="l509.html">人工智能：让另一个意识替我寻找答案</a></li>
+<li><a href="l510.html">生命的摇摆：人为什么永远无法满足</a></li>
+<li><a href="l511.html">社会、进步与人类的未来</a></li>
+<li><a href="l512.html">哲学家与永远无法解决的问题</a></li>
+<li><a href="l513.html">身份、命运与存在的意义</a></li>
+<li><a href="l514.html">人工智能、上帝与最后的拼图</a></li>
+<li><a href="l515.html">痛苦与美好，最终是否会变得无足轻重</a></li>
+<li><a href="l516.html">如果人生终究会结束，我们应该如何生活</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第六部分：重新获得主动权——建立自己的生活</div><ul class="nav-sub">
+<li><a href="l601.html">按照自己的方式生活</a></li>
+<li><a href="l602.html">不再为了评分和竞争而做事</a></li>
+<li><a href="l603.html">重新发现自己的表达方式</a></li>
+<li><a href="l604.html">把想法转化为实际行动</a></li>
+<li><a href="l605.html" class="active">重新认识学习、效率与反馈</a></li>
+<li><a href="l606.html">重新认识工作与职业选择</a></li>
+<li><a href="l607.html">重新建立人与机器之间的关系</a></li>
+<li><a href="l608.html">利用现代工具重新组织自己的创造力</a></li>
+<li><a href="l609.html">重新理解自己的生活秩序</a></li>
+<li><a href="l610.html">重新获得属于自己的幸福</a></li>
+</ul></div>
+<ul><li><a href="lend.html">尾声</a></li></ul>
+</div></div>
+</nav>
+<main class="content">
+  <article class="page">
+    <p class="kicker">长篇 · 第六部分：重新获得主动权——建立自己的生活</p>
+    <h1 class="page-title">重新认识学习、效率与反馈</h1>
+<p>既然行动和结果之间存在这么大的距离，那么我可能还需要重新理解，自己过去一直在追求的学习效率究竟是什么。</p>
+<p>我一直是一个非常喜欢钻研学习方法的人，在这方面做过各种各样的研究。</p>
+<p>但归根结底，学习的本质可能就是让大脑在一定的环境中发现规律，并通过反馈不断调整自己的行为。从这个角度来看，它似乎可以与强化学习（Reinforcement Learning）进行比较。</p>
+<p>甚至还有Reward Hacking之类的概念。</p>
+<p>我后来越想越觉得，这个比喻不太吉利：如果学习只是在骗取自己的多巴胺，那么我这些年辛辛苦苦掌握的，到底是知识，还是一套喂糖的机关？</p>
+<p>比如，以前就有一种利用压力促进学习的方法。这是非常常见的一种措施。还有每天重复记忆、反复背诵特定内容的方式，以及独自一人钻进自习室，拿着几本小册子在那里写作业、当做题家的方式。</p>
+<p>听音乐也可能促进学习。以前，我听一些当时比较流行、比较新奇的电子音乐时，会感觉精神状态有所改善，学习效率也可能随之提高。</p>
+<p>但音乐听久了也会产生习惯化。以前能够带来新鲜感的音乐，后来可能就不再具有相同的效果。因此，或许可以轮换不同的音乐风格，接触以前没有听过的类型，甚至利用AI帮助自己探索新的音乐组合。</p>
+<p>我有时候甚至会想，能不能让AI预测一些自己从未听过、但可能更容易引起自己兴趣的音乐风格，从而改善学习时的状态。这件事情挺荒唐的。</p>
+<p>我连自己究竟想听什么都没有完全把握，却指望一个算法替我猜出哪一种声音能够让我兴奋。</p>
+<p>不过，学习也不一定需要始终依赖压力。</p>
+<p>在没有过度压力的情况下，无论是理解知识、模仿他人的行为，还是建立新的技能，都可能变得更加容易。观察别人如何学习，本身也是一种模仿学习。</p>
+<p>至于过去研究过的速记法、速读法、录音法、记笔记法，现在我也没有必要再把它们当成必须坚持的固定流程。</p>
+<p>因为没有人考试，我也不知道自己对这些东西究竟有什么想法，不知道该不该继续使用，甚至不知道是否有必要按照过去的习惯执行。</p>
+<p>所以，有些时候我会一直拖着，甚至把以前看过的内容一遍又一遍地拿出来看。</p>
+<p>这让我意识到，学习方法本身并不应该成为学习的最终目的。</p>
+<p>某种方法能不能帮我理解知识、解决问题，我自己可以检验；确实没有必要，就可以放弃。</p>
+<p>学习内容本身也值得重新选择。</p>
+<p>我已经很久没有认真读过完整的文学作品了，最近读的似乎大多是工具书，因为工具书读完之后通常能够直接应用到实际工作中，甚至帮助自己赚钱。</p>
+<p>不过，现在我也逐渐觉得，未必有必要刻意读完每一本完整的工具书。有时候，只需要先了解相关话题，知道知识在哪里，知道可以从哪里寻找电子书和其他资料，再利用AI帮助自己整理重点，就已经能够解决不少问题。</p>
+<p>毕竟，现有的AI似乎已经把整个互联网都读过一遍了。</p>
+<p>那我呢？</p>
+<p>我是去读它读剩下的，还是去读它读不到、也不打算替我读的那一点？</p>
+<p>我并不是说AI已经真正理解了互联网中的全部知识，也不是说人类已经没有必要阅读。恰恰相反，工具越是发达，人越需要知道自己究竟想解决什么问题。</p>
+<p>AI可以帮助我检索、总结、比较和分析，却不能替代所有实际经验，更不能替我决定什么东西值得投入时间。</p>
+<p>我也开始重新理解过去那些看似毫无用处的语文题目。</p>
+<p>比如，为什么语文课要那么出题？以前我可能觉得那些题目非常无聊，但后来才发现，人们实际写作时本来就是断断续续的。作者需要反复修改文字，编辑也需要不断添加、删减和调整片段。</p>
+<p>以前那些看似毫无用处的问题，其实可能就是日常文字工作中的一部分。</p>
+<p>这也让我意识到，动机、手段和目的之间并不总是直接对应的。一个看似为了考试设计的训练，未必只能用于考试；一种看似为了提高效率而发明的方法，也未必一定能够提高效率。</p>
+<p>真正重要的还是具体的使用场景。</p>
+<p>除了学习内容和方法，我逐渐发现，反馈本身也非常重要。</p>
+<p>人最好能够及时收到行动之后的反馈，而且在很多情况下，反馈越及时越好。</p>
+<p>当一个人做了一件事情，却迟迟得不到回应时，很容易陷入焦虑和反复猜测之中。这也是为什么人们通常不喜欢别人的沉默和不予理睬。</p>
+<p>不过，反馈并不一定只能来自别人。</p>
+<p>当别人沉默的时候，当自己对事情一筹莫展的时候，我最好能够及时找到其他自己感兴趣的事情，比如玩游戏、学习外语、写作、编程，或者与其他人进行正常的交流。</p>
+<p>不要浪费情绪高涨的大好时机，也不要把自己的生活停留在等待状态。</p>
+<p>更重要的是，不要一直等着别人改变。</p>
+<p>遇到人际关系方面的问题，不要一个人闷着头想，也不要随意假设别人的动机。能够直接询问的，就尽量问清楚；如果问不清楚，或者得到明确的否定回答，也应该允许自己停止纠缠。</p>
+<p>道理我好像都懂了：反馈要快，等待要短，猜测要少，沟通要多。</p>
+<p>可“直接放弃一个人”这句话说起来干脆，落到我身上就没那么利索了。</p>
+<p>我有时候分不清自己是在果断止损，还是在替自己的不敢再问，找一个漂亮的台阶。</p>
+<p>也许学习反馈和人际反馈之间确实存在某些相似之处，但它们毕竟不是同一回事。机器可以通过明确的奖励信号调整策略，人却不一定能够用一个简单的分数衡量自己的感受。</p>
+<p>我不应该把所有人都当成需要不断提供反馈的系统，也不应该把自己的情绪完全交给别人的回应来决定。</p>
+<p>我可以主动沟通，也可以在没有得到回应的时候，继续自己的生活。</p>
+  </article>
+  <nav class="prevnext">
+    <a href="l604.html">← 上一章</a><a href="l606.html">下一章 →</a>
+  </nav>
+</main>
+<script src="nav.js"></script>
+</body>
+</html>

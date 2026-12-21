@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>上帝、命运与自由意志 · 在控制与自由之间</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="tb-left">
+    <button class="icon-btn" id="menuBtn" aria-label="显示/隐藏侧栏" title="侧栏">☰</button>
+    <a class="icon-btn desktop-only" href="index.html" aria-label="首页" title="首页">⌂</a>
+  </div>
+  <span class="site-title">在控制与自由之间</span>
+  <div class="tb-right">
+    <a class="icon-btn desktop-only" href="https://github.com/james4ever0/control_and_freedom/releases" aria-label="PDF 下载" title="PDF 下载">⬇</a>
+    <a class="icon-btn desktop-only" href="https://github.com/james4ever0/control_and_freedom" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+    <button class="icon-btn desktop-only" id="themeBtn" aria-label="切换主题" title="主题">◐</button>
+    <div class="more-wrap mobile-only">
+      <button class="icon-btn" id="moreBtn" aria-label="更多" title="更多">⋮</button>
+      <div class="more-menu" id="moreMenu" hidden>
+        <a href="index.html">⌂ 首页</a>
+        <a href="https://github.com/james4ever0/control_and_freedom/releases">⬇ PDF 下载</a>
+        <a href="https://github.com/james4ever0/control_and_freedom"><svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg> GitHub</a>
+        <button type="button" id="themeBtnM">◐ 切换主题</button>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="overlay" id="overlay"></div>
+<nav class="sidebar" id="sidebar">
+<div class="nav-book">
+<a class="nav-book-title" href="index.html">在控制与自由之间</a>
+<div class="nav-group"><div class="nav-group-title">短篇</div><ul>
+<li><a href="s01.html">我似乎觉得有什么在看着我</a></li>
+<li><a href="s02.html">我为什么如此需要控制</a></li>
+<li><a href="s03.html">我如何学会通过模仿接近别人</a></li>
+<li><a href="s04.html">喜欢、依赖、占有与爱情</a></li>
+<li><a href="s05.html">当我试图用技术控制世界</a></li>
+<li><a href="s06.html">当控制失效，我开始怀疑自己</a></li>
+<li><a href="s07.html">我开始重新理解自由</a></li>
+<li><a href="s08.html">如果爱不意味着控制</a></li>
+</ul></div>
+<div class="nav-group"><div class="nav-group-title">长篇</div>
+<ul><li><a href="l00.html">序言：寻找自己的生活</a></li></ul>
+<div class="nav-part-group"><div class="nav-part">第一部分：我所处的世界——规则与规训</div><ul class="nav-sub">
+<li><a href="l101.html">为什么我必须和别人比较？</a></li>
+<li><a href="l102.html">标准答案与优等生崇拜</a></li>
+<li><a href="l103.html">模仿、学习与思想的自主权</a></li>
+<li><a href="l104.html">社会精英与被机器化的人生</a></li>
+<li><a href="l105.html">竞争、控制与人与人之间的相互利用</a></li>
+<li><a href="l106.html">主流价值观与责任的困境</a></li>
+<li><a href="l107.html">反抗规则，还是重新建立自己的规则？</a></li>
+<li><a href="l108.html">混乱、未知与标准化社会</a></li>
+<li><a href="l109.html">人工智能与新的社会控制</a></li>
+<li><a href="l110.html">建立属于自己的意识领地</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第二部分：身体与自我——无法摆脱的生物属性</div><ul class="nav-sub">
+<li><a href="l201.html">身体是一座无法轻易离开的牢笼</a></li>
+<li><a href="l202.html">情绪、神经系统与身体的相互影响</a></li>
+<li><a href="l203.html">激素与性别：我为什么如此在意自己的身体？</a></li>
+<li><a href="l204.html">对性腺的厌恶与身体自主权</a></li>
+<li><a href="l205.html">女性化表达、声音与重新认识自己</a></li>
+<li><a href="l206.html">欲望、愉悦与情绪资源化</a></li>
+<li><a href="l207.html">药物、生物黑客与自我实验的边界</a></li>
+<li><a href="l208.html">衰老、永生与对生物属性的反抗</a></li>
+<li><a href="l209.html">身体改造与未来的人机融合</a></li>
+<li><a href="l210.html">自由究竟意味着什么？</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第三部分：人与人之间——喜欢、讨厌与相互控制</div><ul class="nav-sub">
+<li><a href="l301.html">我究竟是喜欢一个人，还是讨厌一个人？</a></li>
+<li><a href="l302.html">善意背后的动机：为什么我总觉得自己可能被利用？</a></li>
+<li><a href="l303.html">初恋、评价与情绪价值</a></li>
+<li><a href="l304.html">喜欢与讨厌为什么总是纠缠在一起？</a></li>
+<li><a href="l305.html">性别、性格模仿与亲密关系</a></li>
+<li><a href="l306.html">为什么我有时会攻击那些对我好的人？</a></li>
+<li><a href="l307.html">关系中的付出、索取与责任</a></li>
+<li><a href="l308.html">恋爱究竟是一种相互照顾，还是一场消耗？</a></li>
+<li><a href="l309.html">一个人生活，是否反而更加自由？</a></li>
+<li><a href="l310.html">喜欢一个人，是否意味着要把自己交给他？</a></li>
+<li><a href="l311.html">当所有人都在互相控制时，爱还剩下什么？</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第四部分：记忆与创伤——我为什么变成这样</div><ul class="nav-sub">
+<li><a href="l401.html">家庭环境：从父亲身上学到的控制</a></li>
+<li><a href="l402.html">童年与学校：欺负、竞争和无法理解的规则</a></li>
+<li><a href="l403.html">成绩、同学与竞争：为什么我逐渐不相信别人</a></li>
+<li><a href="l404.html">双手写字：不愿意接受既定的生活方式</a></li>
+<li><a href="l405.html">第一台电脑：对失去的恐惧</a></li>
+<li><a href="l406.html">名字、电话与日常生活中的防御机制</a></li>
+<li><a href="l407.html">从具体的伤害到对整个世界的恐惧</a></li>
+<li><a href="l408.html">对他人的猜疑：为什么连善意也无法接受</a></li>
+<li><a href="l409.html">对过去的反复回忆：无法结束的自我审判</a></li>
+<li><a href="l410.html">学习与自我否定：为什么总觉得自己追不上别人</a></li>
+<li><a href="l411.html">假装自己拥有控制权：反抗与失控之间</a></li>
+<li><a href="l412.html">重新理解过去：我究竟是在保护自己，还是在重复伤害</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第五部分：永生与死亡——对存在意义的追问</div><ul class="nav-sub">
+<li><a href="l501.html">人生是一场没有答案的试卷</a></li>
+<li><a href="l502.html">快乐是否真实，痛苦是否必要</a></li>
+<li><a href="l503.html">现实、记忆与无法确定的真实</a></li>
+<li><a href="l504.html">控制一切，还是接受不可控</a></li>
+<li><a href="l505.html">永生：对死亡的恐惧与对时间的渴望</a></li>
+<li><a href="l506.html">永生与孤独：如果所有人都会离开</a></li>
+<li><a href="l507.html">死亡、轮回与无法逃避的终点</a></li>
+<li><a href="l508.html" class="active">上帝、命运与自由意志</a></li>
+<li><a href="l509.html">人工智能：让另一个意识替我寻找答案</a></li>
+<li><a href="l510.html">生命的摇摆：人为什么永远无法满足</a></li>
+<li><a href="l511.html">社会、进步与人类的未来</a></li>
+<li><a href="l512.html">哲学家与永远无法解决的问题</a></li>
+<li><a href="l513.html">身份、命运与存在的意义</a></li>
+<li><a href="l514.html">人工智能、上帝与最后的拼图</a></li>
+<li><a href="l515.html">痛苦与美好，最终是否会变得无足轻重</a></li>
+<li><a href="l516.html">如果人生终究会结束，我们应该如何生活</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第六部分：重新获得主动权——建立自己的生活</div><ul class="nav-sub">
+<li><a href="l601.html">按照自己的方式生活</a></li>
+<li><a href="l602.html">不再为了评分和竞争而做事</a></li>
+<li><a href="l603.html">重新发现自己的表达方式</a></li>
+<li><a href="l604.html">把想法转化为实际行动</a></li>
+<li><a href="l605.html">重新认识学习、效率与反馈</a></li>
+<li><a href="l606.html">重新认识工作与职业选择</a></li>
+<li><a href="l607.html">重新建立人与机器之间的关系</a></li>
+<li><a href="l608.html">利用现代工具重新组织自己的创造力</a></li>
+<li><a href="l609.html">重新理解自己的生活秩序</a></li>
+<li><a href="l610.html">重新获得属于自己的幸福</a></li>
+</ul></div>
+<ul><li><a href="lend.html">尾声</a></li></ul>
+</div></div>
+</nav>
+<main class="content">
+  <article class="page">
+    <p class="kicker">长篇 · 第五部分：永生与死亡——对存在意义的追问</p>
+    <h1 class="page-title">上帝、命运与自由意志</h1>
+<p>如果死亡是一个无法确定的终点，那么命运是不是也是一种无法确定的安排？</p>
+<p>我肯定是在和魔鬼做交易。</p>
+<p>我写的这些东西，魔鬼看了之后，会给我什么？</p>
+<p>他会说：</p>
+<p>“既然你已经把这些东西写好了，还到处乱发，那肯定说明你已经得到了自己想要的结果。让我们再来做下一个交易吧。既然你已经想得这么明白了，那你肯定也想清楚了，我放弃了什么，就一定能得到什么。那么请问，你下一个要放弃的东西是什么呢？”</p>
+<p>我每次写到这里都会停一下，因为我真的答不上来下一个要交出去的是什么。</p>
+<p>所以，从某种程度上来说，我也是想对自己的命运做出一种反抗。</p>
+<p>因为如果我当时没有写下这些东西，可能境遇会有所不同。</p>
+<p>毕竟，人似乎总是会追求一种对命运的理解，以及对确定性的把握。</p>
+<p>总觉得自己以前做过某些事情，所以才导致了现在的境遇。那么，按照这种思路来说，我写下这些东西，就一定会导致自己之后发生某些事情，对吗？</p>
+<p>如果按照这种确定性的逻辑来看，没有当年写下的那些文章，就不会有现在的我，也不会有之后发生的种种事情。</p>
+<p>于是，我们是不是应该好好感激、好好珍惜以前写过的文字？</p>
+<p>至于这些东西所造成的破坏也好、麻烦也罢，可能都已经不再重要了。毕竟，它们已经成为过去，也已经成为现在这个自己的组成部分。</p>
+<p>我甚至觉得，自己的人生似乎存在着某种规律。</p>
+<p>正因为别人不想让我做某件事情，我就会拼命地去追求。</p>
+<p>正因为有人不想让我用电脑，我就去买一堆电脑。</p>
+<p>正因为大家都不想让我谈恋爱，所以我就拼命地尝试各种恋爱关系，甚至会想要尝试那些原本不在自己预期之内的关系。</p>
+<p>我拼命地想寻找各种机会证明自己，拼命地想拥有那些不被允许拥有的一切。</p>
+<p>似乎这样还能让我欢蹦乱跳地遵循上帝的旨意，完成祂的数据收集任务。</p>
+<p>这就更加荒诞了。</p>
+<p>我明明是在反抗别人对自己的控制，却又可能是在按照某种固定的行为模式进行反抗。</p>
+<p>我想摆脱命运的安排，却又可能因为反抗本身而继续受到命运的驱使。</p>
+<p>可能到了最后，我也只不过是一只在上帝的世界里打转的随机鹦鹉，最后哪里也去不了，什么也干不了。</p>
+<p>哪怕我没有这么强的反骨，或者说我的境遇再随机一些，其实结果也大差不差。</p>
+<p>可能到了最后，也不过是一些是与否、对与错的随机组合。</p>
+<p>我的人生就是为了证明上帝存在吗？</p>
+<p>还是说，上帝本来就存在，不需要谁来证明？</p>
+<p>我就是上帝的棋子，上帝该做什么就做什么，而我能够实现的、无法实现的，全部都被玩弄于股掌之中。</p>
+<p>我想明白的、想不明白的，想控制的、不想被控制的，全部随机而又杂乱地混在一起。</p>
+<p>然后呢？</p>
+<p>这都是上帝的旨意吗？</p>
+<p>我有时候甚至会想，神可能正在给我设下某些限制，避免我在改变自己人生的过程中，过快地耗尽自己的生命，防止神收不到更多的数据。</p>
+<p>因为神可能一开始就希望我好好活下去，最好活得越长越好。</p>
+<p>活得越长，能够收集的数据就越多，能够观察到的现象也越多。</p>
+<p>可能在神所创造的这个世界里，哪怕存在一两个活得非常夸张、离谱的人，对整个社会也不会造成什么特别巨大的危害。</p>
+<p>甚至可能当我活得足够长的时候，别人也已经活得足够长了。</p>
+<p>对于神来说，这种想法或许也是非常好的。</p>
+<p>反正一切都不会跳出祂既有的框架。大不了来一次宇宙大重启，什么事情都不会发生，也根本无法干预神的任何事情，更无法触及神的任何控制权。</p>
+<p>当然，这终究只是我的想象，并不是我能够证明的事实。</p>
+<p>可能是神爱世人，而不是大家互相关爱；可能大家互相关爱并不是真正意义上的关爱，而只是互相利用，甚至可能已经误解了神的意思。</p>
+<p>所以，我也不是很理解这些东西到底是什么意思。</p>
+<p>我以前一点都不相信这些东西，因为我没有时间去相信，也觉得没有什么用。</p>
+<p>按照当时我的观念，我最想做的就是改变自己的人生。</p>
+<p>那么，神真的能够改变一个人的人生吗？</p>
+<p>我也不是很确定。</p>
+<p>这样反复地思考自己的人生，想要做出种种改变，或许在某些宿命论者看来，就像一条在案板上打挺的鱼一样，无济于事。</p>
+<p>可我还是要打挺。</p>
+<p>因为不打挺的话，我连自己是不是在打挺都感觉不到。</p>
+<p>直面自己的命运，不要期待任何人来拯救自己，有什么问题就解决什么问题，砸锅卖铁也要把问题解决。</p>
+<p>可如果连问题和解决都是被写好的参数，那么我这条鱼在案板上扭动的，究竟算不算一种自由？</p>
+<p>我分不清这是反抗，还是剧本里早就安排好的挣扎。</p>
+  </article>
+  <nav class="prevnext">
+    <a href="l507.html">← 上一章</a><a href="l509.html">下一章 →</a>
+  </nav>
+</main>
+<script src="nav.js"></script>
+</body>
+</html>

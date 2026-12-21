@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>善意背后的动机：为什么我总觉得自己可能被利用？ · 在控制与自由之间</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="tb-left">
+    <button class="icon-btn" id="menuBtn" aria-label="显示/隐藏侧栏" title="侧栏">☰</button>
+    <a class="icon-btn desktop-only" href="index.html" aria-label="首页" title="首页">⌂</a>
+  </div>
+  <span class="site-title">在控制与自由之间</span>
+  <div class="tb-right">
+    <a class="icon-btn desktop-only" href="https://github.com/james4ever0/control_and_freedom/releases" aria-label="PDF 下载" title="PDF 下载">⬇</a>
+    <a class="icon-btn desktop-only" href="https://github.com/james4ever0/control_and_freedom" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+    <button class="icon-btn desktop-only" id="themeBtn" aria-label="切换主题" title="主题">◐</button>
+    <div class="more-wrap mobile-only">
+      <button class="icon-btn" id="moreBtn" aria-label="更多" title="更多">⋮</button>
+      <div class="more-menu" id="moreMenu" hidden>
+        <a href="index.html">⌂ 首页</a>
+        <a href="https://github.com/james4ever0/control_and_freedom/releases">⬇ PDF 下载</a>
+        <a href="https://github.com/james4ever0/control_and_freedom"><svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg> GitHub</a>
+        <button type="button" id="themeBtnM">◐ 切换主题</button>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="overlay" id="overlay"></div>
+<nav class="sidebar" id="sidebar">
+<div class="nav-book">
+<a class="nav-book-title" href="index.html">在控制与自由之间</a>
+<div class="nav-group"><div class="nav-group-title">短篇</div><ul>
+<li><a href="s01.html">我似乎觉得有什么在看着我</a></li>
+<li><a href="s02.html">我为什么如此需要控制</a></li>
+<li><a href="s03.html">我如何学会通过模仿接近别人</a></li>
+<li><a href="s04.html">喜欢、依赖、占有与爱情</a></li>
+<li><a href="s05.html">当我试图用技术控制世界</a></li>
+<li><a href="s06.html">当控制失效，我开始怀疑自己</a></li>
+<li><a href="s07.html">我开始重新理解自由</a></li>
+<li><a href="s08.html">如果爱不意味着控制</a></li>
+</ul></div>
+<div class="nav-group"><div class="nav-group-title">长篇</div>
+<ul><li><a href="l00.html">序言：寻找自己的生活</a></li></ul>
+<div class="nav-part-group"><div class="nav-part">第一部分：我所处的世界——规则与规训</div><ul class="nav-sub">
+<li><a href="l101.html">为什么我必须和别人比较？</a></li>
+<li><a href="l102.html">标准答案与优等生崇拜</a></li>
+<li><a href="l103.html">模仿、学习与思想的自主权</a></li>
+<li><a href="l104.html">社会精英与被机器化的人生</a></li>
+<li><a href="l105.html">竞争、控制与人与人之间的相互利用</a></li>
+<li><a href="l106.html">主流价值观与责任的困境</a></li>
+<li><a href="l107.html">反抗规则，还是重新建立自己的规则？</a></li>
+<li><a href="l108.html">混乱、未知与标准化社会</a></li>
+<li><a href="l109.html">人工智能与新的社会控制</a></li>
+<li><a href="l110.html">建立属于自己的意识领地</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第二部分：身体与自我——无法摆脱的生物属性</div><ul class="nav-sub">
+<li><a href="l201.html">身体是一座无法轻易离开的牢笼</a></li>
+<li><a href="l202.html">情绪、神经系统与身体的相互影响</a></li>
+<li><a href="l203.html">激素与性别：我为什么如此在意自己的身体？</a></li>
+<li><a href="l204.html">对性腺的厌恶与身体自主权</a></li>
+<li><a href="l205.html">女性化表达、声音与重新认识自己</a></li>
+<li><a href="l206.html">欲望、愉悦与情绪资源化</a></li>
+<li><a href="l207.html">药物、生物黑客与自我实验的边界</a></li>
+<li><a href="l208.html">衰老、永生与对生物属性的反抗</a></li>
+<li><a href="l209.html">身体改造与未来的人机融合</a></li>
+<li><a href="l210.html">自由究竟意味着什么？</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第三部分：人与人之间——喜欢、讨厌与相互控制</div><ul class="nav-sub">
+<li><a href="l301.html">我究竟是喜欢一个人，还是讨厌一个人？</a></li>
+<li><a href="l302.html" class="active">善意背后的动机：为什么我总觉得自己可能被利用？</a></li>
+<li><a href="l303.html">初恋、评价与情绪价值</a></li>
+<li><a href="l304.html">喜欢与讨厌为什么总是纠缠在一起？</a></li>
+<li><a href="l305.html">性别、性格模仿与亲密关系</a></li>
+<li><a href="l306.html">为什么我有时会攻击那些对我好的人？</a></li>
+<li><a href="l307.html">关系中的付出、索取与责任</a></li>
+<li><a href="l308.html">恋爱究竟是一种相互照顾，还是一场消耗？</a></li>
+<li><a href="l309.html">一个人生活，是否反而更加自由？</a></li>
+<li><a href="l310.html">喜欢一个人，是否意味着要把自己交给他？</a></li>
+<li><a href="l311.html">当所有人都在互相控制时，爱还剩下什么？</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第四部分：记忆与创伤——我为什么变成这样</div><ul class="nav-sub">
+<li><a href="l401.html">家庭环境：从父亲身上学到的控制</a></li>
+<li><a href="l402.html">童年与学校：欺负、竞争和无法理解的规则</a></li>
+<li><a href="l403.html">成绩、同学与竞争：为什么我逐渐不相信别人</a></li>
+<li><a href="l404.html">双手写字：不愿意接受既定的生活方式</a></li>
+<li><a href="l405.html">第一台电脑：对失去的恐惧</a></li>
+<li><a href="l406.html">名字、电话与日常生活中的防御机制</a></li>
+<li><a href="l407.html">从具体的伤害到对整个世界的恐惧</a></li>
+<li><a href="l408.html">对他人的猜疑：为什么连善意也无法接受</a></li>
+<li><a href="l409.html">对过去的反复回忆：无法结束的自我审判</a></li>
+<li><a href="l410.html">学习与自我否定：为什么总觉得自己追不上别人</a></li>
+<li><a href="l411.html">假装自己拥有控制权：反抗与失控之间</a></li>
+<li><a href="l412.html">重新理解过去：我究竟是在保护自己，还是在重复伤害</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第五部分：永生与死亡——对存在意义的追问</div><ul class="nav-sub">
+<li><a href="l501.html">人生是一场没有答案的试卷</a></li>
+<li><a href="l502.html">快乐是否真实，痛苦是否必要</a></li>
+<li><a href="l503.html">现实、记忆与无法确定的真实</a></li>
+<li><a href="l504.html">控制一切，还是接受不可控</a></li>
+<li><a href="l505.html">永生：对死亡的恐惧与对时间的渴望</a></li>
+<li><a href="l506.html">永生与孤独：如果所有人都会离开</a></li>
+<li><a href="l507.html">死亡、轮回与无法逃避的终点</a></li>
+<li><a href="l508.html">上帝、命运与自由意志</a></li>
+<li><a href="l509.html">人工智能：让另一个意识替我寻找答案</a></li>
+<li><a href="l510.html">生命的摇摆：人为什么永远无法满足</a></li>
+<li><a href="l511.html">社会、进步与人类的未来</a></li>
+<li><a href="l512.html">哲学家与永远无法解决的问题</a></li>
+<li><a href="l513.html">身份、命运与存在的意义</a></li>
+<li><a href="l514.html">人工智能、上帝与最后的拼图</a></li>
+<li><a href="l515.html">痛苦与美好，最终是否会变得无足轻重</a></li>
+<li><a href="l516.html">如果人生终究会结束，我们应该如何生活</a></li>
+</ul></div>
+<div class="nav-part-group"><div class="nav-part">第六部分：重新获得主动权——建立自己的生活</div><ul class="nav-sub">
+<li><a href="l601.html">按照自己的方式生活</a></li>
+<li><a href="l602.html">不再为了评分和竞争而做事</a></li>
+<li><a href="l603.html">重新发现自己的表达方式</a></li>
+<li><a href="l604.html">把想法转化为实际行动</a></li>
+<li><a href="l605.html">重新认识学习、效率与反馈</a></li>
+<li><a href="l606.html">重新认识工作与职业选择</a></li>
+<li><a href="l607.html">重新建立人与机器之间的关系</a></li>
+<li><a href="l608.html">利用现代工具重新组织自己的创造力</a></li>
+<li><a href="l609.html">重新理解自己的生活秩序</a></li>
+<li><a href="l610.html">重新获得属于自己的幸福</a></li>
+</ul></div>
+<ul><li><a href="lend.html">尾声</a></li></ul>
+</div></div>
+</nav>
+<main class="content">
+  <article class="page">
+    <p class="kicker">长篇 · 第三部分：人与人之间——喜欢、讨厌与相互控制</p>
+    <h1 class="page-title">善意背后的动机：为什么我总觉得自己可能被利用？</h1>
+<p>有次过年，妹妹被抱起来亲我的时候，我似乎感觉到有些高兴。</p>
+<p>但是转眼一想，我又觉得自己不能这么轻易地动情。</p>
+<p>孩子的行为可能还比较单纯，但是把孩子抱起来亲我的家长到底是怎么想的，那就很难说清楚了。</p>
+<p>可能是想让我喜欢上和小孩相处，借此机会让我以后出力打工；也有可能只是凑热闹，觉得这样比较有意思。</p>
+<p>当然，这些都只是我的猜测。人家也可能根本没有想那么多，只是觉得一家人过年，亲近一下比较正常。</p>
+<p>但问题就在于，我似乎已经无法直接接受这种普通的解释了。</p>
+<p>一旦“善意”和“索取”这两种可能在我的脑子里同时成立，我就再也无法直接相信一件普通的事情。别人只是做了一件很普通的事，我却会先替他把后面的目的补全，补得比他自己想的还要完整。</p>
+<p>我似乎已经习惯了提前预防可能出现的伤害。</p>
+<p>我不再单纯地盯着对方，而是在预判一种可能发生的伤害行为。我预设的控制范围越来越小，只希望让控制变得稳定、可靠，让结果尽可能确定。我不再试图伸手去够那些自己根本够不着的东西。</p>
+<p>一旦看到别人开心，或者看到一些自己无法理解、无法确定的事情，我可能就会产生各种怀疑。</p>
+<p>我甚至会怀疑，别人一旦开心起来，是不是就会对我做些什么。</p>
+<p>这听起来有点荒诞：别人的快乐本来与我无关，可我却把别人的快乐当成一个信号，一个可能轮到我的信号。</p>
+<p>因为我就是这样一个容易怀疑的人，也容易把事情搞砸，让别人心情变糟。</p>
+<p>这些怀疑可能让我自己也变成了一个不稳定因素。我把这种不稳定性带入原本的关系之中，最终造成局面的失控。</p>
+<p>本来，我的出发点是想控制住局面，确保自己不会因为盲目的主观判断而丧失对客观环境的掌控权。</p>
+<p>然而，正是这种怀疑，反而导致了别人对我的怀疑，也让我无法正确理解和把握自己的感受。</p>
+<p>最终，大家都陷入一种不开心的局面。</p>
+<p>班上有男生，或者其他任何人说我恶心、讨厌我的时候，我都会假装不在意。</p>
+<p>因为我似乎可以确信，他们这么做就是因为我不受他们控制。他们想通过这种方式击垮我的心绪，从我这里得到什么，而不是因为我真的做错了什么。</p>
+<p>但这种确信究竟从哪里来的？</p>
+<p>如果我把所有批评都解释成控制，那么我是不是就永远不需要反省自己了？别人说我恶心，是为了控制我；别人说我不负责任，是为了控制我；别人说我需要改变，也是为了控制我。</p>
+<p>这样一来，我岂不是获得了一种非常方便的自我保护机制？</p>
+<p>无论发生什么事情，我都可以把责任推给别人。</p>
+<p>我也是这样面对喜欢我的女生的，觉得反正她们也只是玩玩而已，不会认真。她们可能会在厌烦我的时候去喜欢别人，也可能通过某些行为让我受到伤害。</p>
+<p>仿佛从相互表达善意的那一刻起，就已经注定了最终要分开。</p>
+<p>我似乎在日常生活中感受不到什么真正的善意。因为每当我直接执行别人所谓善意背后的那些指令时，就会发现，他们要么矫枉过正，要么一无所知，或者只是一厢情愿地胡说八道。</p>
+<p>有意思的是，当没有人在我身边，而我自主行动的时候，往往会想起其他人曾经给过我的一些莫名其妙、没头没尾的劝告。</p>
+<p>当时那些劝告确实没有相应的动机解释，也无法与我现在的目的联系起来。</p>
+<p>但现在，我为了完成自己的目的，做了与别人之前要求我、劝告我去做的事情一模一样的事情，目的却变得不一样了。</p>
+<p>可能这就是我真正想要的东西。</p>
+<p>我希望下一次别人让我做事情的时候，对方的目的能够与我的目的保持一致。哪怕我们做的事情完全一样，我也希望自己知道为什么要做。</p>
+<p>毕竟，谁不希望在受到支配的时候，自己想做的事情恰好与别人想做的事情一致呢？</p>
+<p>但往往这又显得很假。</p>
+<p>似乎这一切都是虚幻的。可能意识到这一点之后，自己能够得到的报酬反而会变少。因为别人的目的究竟是什么，我还是不太清楚。别人可能只是假装自己的目的和我一样，这只不过是一种社会化策略。</p>
+<p>我把每一枚硬币的两面都翻过来看过，结果两面都磨得发亮，正面反面再也分不清。</p>
+<p>也许我并不是在怀疑善意，我只是在练习一种永远不会失望的姿势。</p>
+<p>可一个永远提前拒绝的人，究竟是被保护了，还是被自己隔离了？</p>
+<p>我也不知道。</p>
+<p>如果哪天我真的不再怀疑了，我第一个认出来的，可能反而是那个已经不会动情了的自己。</p>
+  </article>
+  <nav class="prevnext">
+    <a href="l301.html">← 上一章</a><a href="l303.html">下一章 →</a>
+  </nav>
+</main>
+<script src="nav.js"></script>
+</body>
+</html>
