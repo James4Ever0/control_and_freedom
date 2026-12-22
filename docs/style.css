@@ -37,19 +37,25 @@ body{
 .mobile-only{display:none}
 .more-wrap{position:relative}
 .more-menu{
-  position:absolute; right:0; top:42px; min-width:170px; z-index:40;
+  position:absolute; right:0; top:42px; min-width:0; z-index:40;
   background:var(--bg); border:1px solid var(--border); border-radius:8px;
-  box-shadow:0 4px 16px rgba(0,0,0,.15); padding:6px;
-  display:flex; flex-direction:column;
+  box-shadow:0 4px 16px rgba(0,0,0,.15); padding:4px;
+  display:flex; flex-direction:column; align-items:stretch;
 }
 .more-menu[hidden]{display:none}
-.more-menu a,.more-menu button{
-  display:flex; align-items:center; gap:8px; padding:8px 10px;
+.more-item{
+  display:flex; align-items:center; gap:8px; padding:6px 8px;
   border:none; background:none; color:var(--fg); text-decoration:none;
-  font-size:14px; border-radius:6px; cursor:pointer; text-align:left; width:100%;
-  font-family:inherit;
+  font-size:14px; border-radius:6px; cursor:pointer; text-align:left;
+  font-family:inherit; white-space:nowrap;
 }
-.more-menu a:hover,.more-menu button:hover{background:var(--code); color:var(--accent)}
+.more-item:hover{background:var(--code); color:var(--accent)}
+.mi-ico{
+  flex:0 0 18px; width:18px; height:18px; line-height:1;
+  display:inline-flex; align-items:center; justify-content:center; font-size:15px;
+}
+.mi-ico svg{width:16px; height:16px}
+.mi-txt{flex:0 0 auto; white-space:nowrap}
 .overlay{display:none}
 .sidebar{
   position:fixed; top:0; left:0; bottom:0; width:280px; z-index:20;
